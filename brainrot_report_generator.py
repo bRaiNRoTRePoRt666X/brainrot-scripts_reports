@@ -7,7 +7,18 @@ import datetime
 brainrot_phrases = [
     "skibidi toilet rizz", "sigma male grindset", "gyatt level: OHIO",
     "fanum tax on your aura", "edge lord mogging", "brainrot maxxing",
-    "looksmaxxing failed", "meow meow rizzler", "only in ohio"
+    "looksmaxxing failed", "meow meow rizzler", "only in ohio",
+    "level 10 gyatt alert", "aura farming season", "mogging the whole lobby",
+    "rizzing up the baddies", "ohio final boss", "skibidi dop dop yes yes",
+    "fanum taxing the sigma", "brainrot overdose incoming", "sigma grindset 2024",
+    "looksmaxx or die trying", "mewing streak broken", "hawk tuah on that thang",
+    "bussin no cap fr", "cap or no cap", "yeat type beat dropping",
+    "grimace shake challenge", "caseoh eating the whole menu", "baby gronk rizz",
+    "kai cenat mogging", "duke dennis aura check", "touch grass = -5000 aura",
+    "edge maxxing failed", "rizzler certified", "gyatt so fat it needs its own zipcode",
+    "skibidi rizzler 9000", "sigma male pipeline", "brainrot pipeline leak",
+    "only in ohio type beat", "fanum tax evasion", "mewing till i pass out",
+    "looksmaxxing arc activated", "aura points negative", "ultimate brainrot grind"
 ]
 
 def generate_brainrot_report():
